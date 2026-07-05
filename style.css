@@ -1,0 +1,526 @@
+/* ========================================== */
+/* CONFIGURACIÓN GLOBAL                       */
+/* ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #1B2A4A;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #1B2A4A;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 3rem;
+}
+
+/* ========================================== */
+/* SECCIÓN 1: HERO                            */
+/* ========================================== */
+.hero {
+    min-height: 100vh;
+    background: url('fondo-hero.png') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(27, 42, 74, 0.7);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Navegación */
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 40px;
+    z-index: 10;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo img {
+    height: 50px;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #E8752A;
+}
+
+.nav-toggle {
+    display: none;
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Contenido del Hero */
+.hero-content {
+    text-align: center;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    color: #e0e0e0;
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #E8752A;
+    color: #fff;
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background: #d0651f;
+    transform: scale(1.05);
+}
+
+.btn-secondary {
+    display: inline-block;
+    background: transparent;
+    color: #fff;
+    padding: 15px 35px;
+    border-radius: 50px;
+    border: 2px solid #fff;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background 0.3s, color 0.3s;
+}
+
+.btn-secondary:hover {
+    background: #fff;
+    color: #1B2A4A;
+}
+
+.hero-features {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+    color: #fff;
+    font-size: 1.1rem;
+}
+
+.hero-features i {
+    color: #E8752A;
+    margin-right: 8px;
+}
+
+/* ========================================== */
+/* SECCIÓN 2: SERVICIOS                       */
+/* ========================================== */
+.servicios {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.servicio-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.servicio-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.servicio-icon {
+    font-size: 3rem;
+    color: #E8752A;
+    margin-bottom: 1rem;
+}
+
+.servicio-card h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #1B2A4A;
+}
+
+.servicio-card p {
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.servicio-card ul {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.servicio-card ul li {
+    color: #333;
+    padding: 5px 0;
+}
+
+.servicio-card ul li i {
+    color: #E8752A;
+    margin-right: 10px;
+}
+
+.btn-service {
+    display: inline-block;
+    background: #1B2A4A;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn-service:hover {
+    background: #E8752A;
+}
+
+/* ========================================== */
+/* SECCIÓN 3: NOSOTROS                        */
+/* ========================================== */
+.nosotros {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.nosotros-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.nosotros-texto p {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.nosotros-mision-vision {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.mision h3, .vision h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #E8752A;
+    margin-bottom: 0.5rem;
+}
+
+.mision p, .vision p {
+    color: #555;
+}
+
+/* Valores */
+.valores {
+    margin-top: 50px;
+}
+
+.valores h3 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #1B2A4A;
+}
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+}
+
+.valor-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.valor-card i {
+    font-size: 2.5rem;
+    color: #E8752A;
+    margin-bottom: 1rem;
+}
+
+.valor-card h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1B2A4A;
+    margin-bottom: 0.5rem;
+}
+
+.valor-card p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* ========================================== */
+/* SECCIÓN 4: CONTACTO                        */
+/* ========================================== */
+.contacto {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.contacto-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contacto-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+}
+
+.contacto-info p {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.contacto-info i {
+    color: #E8752A;
+    margin-right: 15px;
+    width: 25px;
+}
+
+.contacto-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+}
+
+.contacto-form button {
+    border: none;
+    cursor: pointer;
+}
+
+/* ========================================== */
+/* FOOTER                                    */
+/* ========================================== */
+footer {
+    background: #1B2A4A;
+    padding: 40px 0 20px;
+    color: #fff;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.footer-logo img {
+    height: 40px;
+}
+
+.footer-logo p {
+    margin-top: 10px;
+    color: #ccc;
+}
+
+.footer-links {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.footer-links a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #E8752A;
+}
+
+.footer-social {
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+}
+
+.footer-social a {
+    color: #ccc;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: #E8752A;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #2a3b5e;
+    padding-top: 20px;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* ========================================== */
+/* RESPONSIVE (MÓVIL)                         */
+/* ========================================== */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        background: #1B2A4A;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-features {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .nosotros-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contacto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+}

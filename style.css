@@ -44,8 +44,10 @@ body {
     align-items: center;
     justify-content: center;
     position: relative;
+    padding-top: 0; /* Aseguramos que no haya padding extra */
 }
 
+/* Overlay del Hero (oscurece la imagen de fondo) */
 .hero-overlay {
     position: absolute;
     top: 0;
@@ -58,6 +60,7 @@ body {
     justify-content: center;
     align-items: center;
     padding: 20px;
+    padding-top: 80px; /* Espacio para la barra blanca */
 }
 
 /* Navegación */
@@ -66,20 +69,28 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    padding: 20px 40px;
+    padding: 0; /* Quitamos el padding para que la barra ocupe todo el ancho */
     z-index: 10;
+    background-color: #FFFFFF; /* <--- FONDO BLANCO */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Sombra sutil para darle profundidad */
 }
 
 .nav-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    max-width: 1200px; /* Para centrar el contenido en pantallas grandes */
+    margin: 0 auto;
+    padding: 10px 20px; /* Espaciado interno de la barra */
 }
 
+/* Logo en la barra blanca */
 .nav-logo img {
-    height: 50px;
+    height: 50px; /* Ajusta la altura según tu logo */
+    display: block;
 }
 
+/* Menú de navegación en la barra blanca */
 .nav-menu {
     list-style: none;
     display: flex;
@@ -87,22 +98,25 @@ body {
 }
 
 .nav-menu a {
-    color: #fff;
+    color: #1B2A4A; /* <--- TEXTO AZUL MARINO */
     text-decoration: none;
     font-weight: 600;
     transition: color 0.3s;
+    font-size: 1rem;
 }
 
 .nav-menu a:hover {
-    color: #E8752A;
+    color: #E8752A; /* Naranja al pasar el mouse */
 }
 
+/* Botón del menú hamburguesa (para móvil) */
 .nav-toggle {
     display: none;
-    color: #fff;
+    color: #1B2A4A; /* <--- CAMBIAMOS A AZUL MARINO */
     font-size: 1.5rem;
     cursor: pointer;
 }
+
 
 /* Contenido del Hero */
 .hero-content {
@@ -461,22 +475,29 @@ footer {
     .nav-menu {
         display: none;
         flex-direction: column;
-        background: #1B2A4A;
+        background: #FFFFFF; /* Fondo blanco en móvil */
         position: absolute;
         top: 70px;
         left: 0;
         width: 100%;
         padding: 20px;
         gap: 15px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     }
 
     .nav-menu.active {
         display: flex;
     }
 
+    .nav-menu a {
+        color: #1B2A4A; /* Texto azul marino en móvil */
+        font-weight: 600;
+    }
+
     .nav-toggle {
         display: block;
     }
+}
 
     .hero-content h1 {
         font-size: 2.2rem;
